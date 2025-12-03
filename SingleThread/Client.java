@@ -6,6 +6,8 @@ import java.net.InetAddress;
 import java.net.Socket;
 import java.net.UnknownHostException;
 
+// I am adding a comment here to work on braching so i will addsome gargabe code to it
+
 public class Client {
     public void run() throws UnknownHostException, IOException{
         int port = 8090;
@@ -21,6 +23,7 @@ public class Client {
     }
     
     public static void main(String[] args) {
+        System.out.println("I am happy to work with webservers and socket programming, Java is fun and valueable to learn");
         Client client = new Client();
         try{
             client.run();
